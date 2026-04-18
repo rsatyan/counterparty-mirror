@@ -99,9 +99,9 @@ Three real examples — one for each mode — from the [live benchmark runs](htt
 
 ---
 
+## Install
 
-
-1. **Download this repo** or clone it.
+1. **Download the packaged skill** — grab [`dist/counterparty-mirror.zip`](https://github.com/rsatyan/counterparty-mirror/raw/main/dist/counterparty-mirror.zip), or clone this repo and use the `SKILL.md` + `reference/` folder directly.
 2. **Add it to your Claude skills folder.** ([Claude skills docs →](https://docs.claude.com/en/docs/claude-code/skills))
 3. **Invoke it** by pasting a draft email and asking Claude to preview how it'll land.
 
@@ -138,6 +138,8 @@ counterparty-mirror/
 │   └── sample-interactions.md        # Three worked examples across modes
 ├── benchmarks/
 │   └── test-cases.md                 # 10-email benchmark for evaluating skill quality
+├── dist/
+│   └── counterparty-mirror.zip       # Packaged skill (SKILL.md + reference/ + LICENSE)
 ├── wiki/                             # GitHub Wiki pages (upload to enable Wiki on repo)
 │   ├── Home.md
 │   ├── Getting-Started.md

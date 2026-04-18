@@ -45,7 +45,7 @@ The skill has three output modes, each designed for a different kind of decision
 - Optional **[probable reply 3]**.
 - **Volley verdict** — does the draft get to your stated outcome? What 1–2 changes would shift it?
 
-**When to use it:** When the recipient's response will shape what you do next. Investor emails, sales follow-ups, complex negotiations, anything where you want to see the conversation unfold before committing to move one.
+**When to use it:** When the recipient's response will shape what you do next. Investor emails, sales follow-ups, complex negotiations, anything where you want to see the conversation unfold before committing to your move.
 
 **Critical convention:** All simulated reply text is in *italics* and labeled **[probable reply]**. The skill never hides the fact that it's hypothesis, not prophecy.
 
