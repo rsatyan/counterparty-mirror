@@ -53,7 +53,7 @@ If you skip any of these, the skill will ask for them (or fall back to archetype
 
 - **Reaction** (default) — *"How will this land?"* Best for the 80% case: a quick gut-check before sending.
 - **Volley** — *"Show me the reply thread."* Best when you want to see if your email gets to the outcome you want, or when the recipient's probable reply will shape what you say next.
-- **Rred Team** — *"What are all the ways this goes wrong?"* Best for high-stakes emails: disputes, resignations, negotiations, difficult family conversations. More comprehensive, less narrative.
+- **Red Team** — *"What are all the ways this goes wrong?"* Best for high-stakes emails: disputes, resignations, negotiations, difficult family conversations. More comprehensive, less narrative.
 
 ## What the skill does NOT do
 
