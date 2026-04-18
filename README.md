@@ -201,30 +201,7 @@ If you ship a meaningful improvement, a PR is welcome. If you ship a version tha
 
 ## Related work
 
-- [`cheap-business-class-finder`](https://github.com/rsatyan/cheap-business-class-finder) — same author's previous skill: expert flight-hacking strategies bundled into a reusable agent.
+- [`cheap-business-class-finder`](https://github.com/rsatyan/cheap-business-class-finder) — my previous skill: expert flight-hacking strategies bundled into a reusable agent.
 - Where that one bundled *knowledge*, this one bundles an *interaction pattern* (role simulation). Both are attempts to show what Claude skills can do when pointed at a specific, real problem.
 
 ---
-
-## Publishing the Wiki
-
-GitHub Wikis are a separate git repository per project. The `wiki/` folder in this repo contains the pages; you copy them into your wiki repo to publish them.
-
-```bash
-# One-time: enable Wiki on your repo via GitHub Settings → Features → Wikis ✓
-# Then create at least one wiki page through the GitHub UI to initialize the wiki repo.
-
-# Clone the wiki repo (note: same URL as the repo but with .wiki.git suffix)
-git clone https://github.com/rsatyan/counterparty-mirror.wiki.git
-cd counterparty-mirror.wiki
-
-# Copy the wiki pages from the main repo
-cp ../counterparty-mirror/wiki/*.md .
-
-# Commit and push
-git add .
-git commit -m "Initial wiki publication"
-git push origin master   # yes, wiki default branch is still 'master' on GitHub
-```
-
-Pages will be live at `https://github.com/rsatyan/counterparty-mirror/wiki` immediately after push.
